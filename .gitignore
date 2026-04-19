@@ -1,0 +1,12 @@
+# Hook runtime state — belongs in user's ~/.claude, not in this repo
+timestamps/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*.swp
+.vscode/
+.idea/
